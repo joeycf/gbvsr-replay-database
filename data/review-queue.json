@@ -238,6 +238,35 @@
     "durationSec": 366
   },
   {
+    "id": "DemlrKW4JIs",
+    "kind": "duplicate-candidate",
+    "channel": "yumegiwa",
+    "title": "【オオカワ(Vira ヴィーラ)VS イワシ(Vaseraga バザラガ)】#GBVSR No108 金曜だから夜更かし🔥Season2",
+    "publishedAt": "2026-11-30T10:00:38Z",
+    "durationSec": 388,
+    "handles": [
+      "オオカワ",
+      "イワシ"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "イワシ",
+          "オオカワ"
+        ],
+        "characters": [
+          "vaseraga",
+          "vira"
+        ],
+        "playedOn": "2026-11-30"
+      },
+      "ids": [
+        "DemlrKW4JIs",
+        "y36n7R0oW24"
+      ]
+    }
+  },
+  {
     "id": "LDJq_OIePb4@0",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
@@ -992,6 +1021,35 @@
       "ids": [
         "nxX2ZlWzlNM",
         "5vYc6fpCYZ0"
+      ]
+    }
+  },
+  {
+    "id": "_eVwdBjhi14",
+    "kind": "duplicate-candidate",
+    "channel": "yumegiwa",
+    "title": "【オオカワ(Vira ヴィーラ)VS こやお(Narmaya ナルメア)】#GBVSR No82 金曜だから夜更かし🔥Season2",
+    "publishedAt": "2026-02-15T10:00:57Z",
+    "durationSec": 422,
+    "handles": [
+      "オオカワ",
+      "こやお"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "こやお",
+          "オオカワ"
+        ],
+        "characters": [
+          "narmaya",
+          "vira"
+        ],
+        "playedOn": "2026-02-15"
+      },
+      "ids": [
+        "_eVwdBjhi14",
+        "4KmTtETdozE"
       ]
     }
   },
@@ -2704,6 +2762,64 @@
       "ids": [
         "unL6qP4Kw-g",
         "k0-BGdO6cIo"
+      ]
+    }
+  },
+  {
+    "id": "jDRSgVgl1rI",
+    "kind": "duplicate-candidate",
+    "channel": "yumegiwa",
+    "title": "【ぶちぬき(soriz ソリッズ )VS ひのきの棒(sandalphon サンダルフォン)】#GBVSR No.48 金曜だから夜更かし Winners Final🔥season2",
+    "publishedAt": "2025-03-21T10:00:56Z",
+    "durationSec": 743,
+    "handles": [
+      "ぶちぬき",
+      "ひのきの棒"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "ひのきの棒",
+          "ふちぬき"
+        ],
+        "characters": [
+          "sandalphon",
+          "soriz"
+        ],
+        "playedOn": "2025-03-21"
+      },
+      "ids": [
+        "jDRSgVgl1rI",
+        "DPjXRsAbDL4"
+      ]
+    }
+  },
+  {
+    "id": "xSQyHTE835Y",
+    "kind": "duplicate-candidate",
+    "channel": "yumegiwa",
+    "title": "【ひのきの棒(sandalphon サンダルフォン )VS 小雨(lancelot ランスロット)】#GBVSR No.47 金曜だから夜更かし Grand Final🔥season2",
+    "publishedAt": "2025-03-17T10:01:19Z",
+    "durationSec": 1330,
+    "handles": [
+      "ひのきの棒",
+      "小雨"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "ひのきの棒",
+          "小雨"
+        ],
+        "characters": [
+          "lancelot",
+          "sandalphon"
+        ],
+        "playedOn": "2025-03-17"
+      },
+      "ids": [
+        "xSQyHTE835Y",
+        "O2xo0q5t_WY"
       ]
     }
   },
