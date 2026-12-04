@@ -2272,35 +2272,6 @@
     }
   },
   {
-    "id": "gHFtL4Ull0Y",
-    "kind": "duplicate-candidate",
-    "channel": "highLevelReplays",
-    "title": "GBVSR:🔥Greg (Anila) Vs Tav102 (Belial)🔥| High Level Gameplay.",
-    "publishedAt": "2025-07-27T21:30:11Z",
-    "durationSec": 489,
-    "handles": [
-      "Greg",
-      "Tav102"
-    ],
-    "duplicates": {
-      "signature": {
-        "players": [
-          "greg",
-          "tav102"
-        ],
-        "characters": [
-          "anila",
-          "belial"
-        ],
-        "playedOn": "2025-07-27"
-      },
-      "ids": [
-        "gHFtL4Ull0Y",
-        "ILHNaI1xryU"
-      ]
-    }
-  },
-  {
     "id": "ILOiwozJVNg@31741",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
