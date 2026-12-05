@@ -1,8 +1,8 @@
 # GBVSR pipeline report
 
-- **16404** published records · **2927** players · **40** fighters
+- **16432** published records · **2927** players · **40** fighters
 - **244** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
-- **197** pending review item(s) — absent from the site, never guessed
+- **198** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **9** of 9 confirmed fighter-named players present in the registry; every other handle resolves to no fighter
 - **0** record(s) held on 0 unconfirmed fighter-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -16,7 +16,7 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9473 | 9473 | 9379 | 9379 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9501 | 9501 | 9407 | 9407 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
 | gbvsReplayChannel | gbvsReplayChannel | 1957 | 1957 | 1759 | 1759 | 126 (120s) | 0 | 50 |
 | yumegiwa | yumegiwa | 1024 | 1024 | 896 | 896 | 8 (120s) | 1 | 4 |
@@ -62,7 +62,7 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 18756 | 0 | 2 | 6 (0.0%) | 18758 |
+| highLevelReplays | handle-outside | 18812 | 0 | 2 | 6 (0.0%) | 18814 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
 | gbvsReplayChannel | handle-first-bare | 415 | 1 | 3102 | 9 (0.3%) | 3518 |
 | yumegiwa | handle-outside | 1792 | 0 | 0 | 1 (0.1%) | 1792 |
@@ -79,7 +79,7 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 229 | 6979 | 1640 | 531 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 229 | 7000 | 1644 | 534 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
@@ -94,7 +94,7 @@ single-pairing sessions (recon 2026-09-29).
 
 ## Handles
 
-- word count per side: 1 → 24774 · 2 → 1119 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- word count per side: 1 → 24831 · 2 → 1118 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
 - 303 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
@@ -114,15 +114,14 @@ blocking: a departure is usually real (a video deleted or made private). It exis
 the dominant channel deleted part of its own back catalogue at 2–3 videos a day for nine
 months — too slow for the collapse guard, too steady for the silence alarm.
 
-**19** record(s) left:
-- **highLevelReplays** — 19: `3vMK5KLnAPg`, `IcrVGL-mbdA`, `ILHNaI1xryU`, `IaPcdFVxnAo`, `v-3FHIg-d1s`, `fiiowlaWIGU`, `QPOenu0brLU`, `i9d9R-Ikb4E`, `Ag5Rw1uRuI8`, `dHb2LLVKl3E`, `vN9vLN18foI`, `QMMVwizT7KU`, `8J9gAqggsTg`, `MO7f_3a-UuE`, `DFURz90psl8`, `6waI57RTb7A`, `icQj5A2d15U`, `X2Z5zp2Nd9M`, `oXk6JRTa4Ac`
+_None this run._
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
 A signature is player pair × fighter pair × upload day. It is a HYPOTHESIS about footage
 identity, not a verdict: a rematch is a legitimate collision, so nothing is dropped on it.
 
-- **169** signature(s) cover more than one record, **347** record(s) in all (2.1% of the archive)
+- **170** signature(s) cover more than one record, **349** record(s) in all (2.1% of the archive)
 - **44** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
@@ -141,7 +140,7 @@ identity, not a verdict: a rematch is a legitimate collision, so nothing is drop
 
 - EX mode (Ver 2.20; Gran, Djeeta, Narmaya): **305** channel side(s) and 0 catalogue side(s) carry a valid mark; 0 mark(s) refused (wrong fighter or before 2.20 — listed in the residue). The mark is POSITIVE
   evidence only: an unmarked record is unknown, never base.
-- skins stripped from fighter slots: B.Butterfly×568, Crimson Bomber×235, Lady Serenity×181, Sinborne Redeemer×93, Indigo Witch×89, Summer×80, M.M. L∞k Up×61, Diamond Heart×58, No Fear, No Gain×49, Knight of Passion×32, Knight's Finery×29, Arbitrator of the Shore×14, Reverent Attire×9, Conqueror's Carapace×8, Sumer×3, L.Serenity×3, INdigo Witch×2, Spooky Vicky×1
+- skins stripped from fighter slots: B.Butterfly×571, Crimson Bomber×237, Lady Serenity×183, Sinborne Redeemer×93, Indigo Witch×89, Summer×80, M.M. L∞k Up×61, Diamond Heart×58, No Fear, No Gain×49, Knight of Passion×32, Knight's Finery×29, Arbitrator of the Shore×14, Reverent Attire×9, Conqueror's Carapace×8, Sumer×3, L.Serenity×3, INdigo Witch×2, Spooky Vicky×1
 - refused by the release floor (a fighter before they shipped): 0 sampled, 0 catalogue row(s)
 
 ## Registry invariant — no player is a fighter
@@ -343,4 +342,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-04T18:26:29.772Z_
+_Generated 2026-12-05T18:28:55.968Z_
