@@ -2786,6 +2786,10 @@
     "handle": "Drunk Rat"
   },
   {
+    "id": "dsar",
+    "handle": "Dsar"
+  },
+  {
     "id": "duckator",
     "handle": "Duckator"
   },
@@ -12914,6 +12918,10 @@
     "handle": "Wandreh"
   },
   {
+    "id": "waow",
+    "handle": "Waow"
+  },
+  {
     "id": "washed-sloplotta",
     "handle": "Washed Sloplotta"
   },
@@ -14351,10 +14359,6 @@
     "handle": "ぽじこ"
   },
   {
-    "id": "ほしこ-改",
-    "handle": "ぽじこ 改"
-  },
-  {
     "id": "ホチョムキン",
     "handle": "ポチョムキン"
   },
@@ -14577,10 +14581,6 @@
   {
     "id": "桜花",
     "handle": "桜花"
-  },
-  {
-    "id": "檜乃棒",
-    "handle": "檜乃棒"
   },
   {
     "id": "水无月红白",
