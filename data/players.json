@@ -2133,6 +2133,10 @@
     "handle": "Crow"
   },
   {
+    "id": "cryle008",
+    "handle": "cryle008"
+  },
+  {
     "id": "cryptichints",
     "handle": "Cryptichints"
   },
@@ -4354,7 +4358,8 @@
     "handle": "Hinokino",
     "extra": {
       "aliases": [
-        "hinokino"
+        "hinokino",
+        "hinokino@"
       ]
     }
   },
@@ -9620,6 +9625,10 @@
     "handle": "Retro"
   },
   {
+    "id": "retroocarina",
+    "handle": "retroocarina"
+  },
+  {
     "id": "retroredux",
     "handle": "RetroRedux"
   },
@@ -12734,6 +12743,10 @@
     "handle": "Valdygar"
   },
   {
+    "id": "vallhala",
+    "handle": "Vallhala"
+  },
+  {
     "id": "vandine",
     "handle": "Vandine"
   },
@@ -14359,6 +14372,10 @@
     "handle": "ぽじこ"
   },
   {
+    "id": "ほしこ-改",
+    "handle": "ぽじこ 改"
+  },
+  {
     "id": "ホチョムキン",
     "handle": "ポチョムキン"
   },
@@ -14581,6 +14598,10 @@
   {
     "id": "桜花",
     "handle": "桜花"
+  },
+  {
+    "id": "檜乃棒",
+    "handle": "檜乃棒"
   },
   {
     "id": "水无月红白",
