@@ -877,35 +877,6 @@
     }
   },
   {
-    "id": "DIDu2-tdOI0",
-    "kind": "duplicate-candidate",
-    "channel": "yumegiwa",
-    "title": "【まだだまえ(Vikala ビカラ)VS Guylian(Gran Beatrix グラン ベアトリクス)】#GBVSR No85 金曜だから夜更かし🔥Season2",
-    "publishedAt": "2026-03-28T10:01:03Z",
-    "durationSec": 454,
-    "handles": [
-      "まだだまえ",
-      "Guylian"
-    ],
-    "duplicates": {
-      "signature": {
-        "players": [
-          "guylian",
-          "またたまえ"
-        ],
-        "characters": [
-          "gran",
-          "vikala"
-        ],
-        "playedOn": "2026-03-28"
-      },
-      "ids": [
-        "DIDu2-tdOI0",
-        "RtPdvmA8Kuo"
-      ]
-    }
-  },
-  {
     "id": "Za96ChEbcHI",
     "kind": "duplicate-candidate",
     "channel": "yumegiwa",
