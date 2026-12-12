@@ -1,6 +1,6 @@
 # GBVSR pipeline report
 
-- **16496** published records · **2933** players · **40** fighters
+- **16505** published records · **2934** players · **40** fighters
 - **245** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
 - **198** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -16,10 +16,10 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9549 | 9549 | 9455 | 9455 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9558 | 9558 | 9464 | 9464 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
-| gbvsReplayChannel | gbvsReplayChannel | 1963 | 1963 | 1765 | 1765 | 126 (120s) | 0 | 50 |
-| yumegiwa | yumegiwa | 1035 | 1035 | 906 | 906 | 10 (120s) | 0 | 4 |
+| gbvsReplayChannel | gbvsReplayChannel | 1964 | 1964 | 1765 | 1765 | 126 (120s) | 0 | 51 |
+| yumegiwa | yumegiwa | 1036 | 1036 | 906 | 906 | 10 (120s) | 0 | 4 |
 | risingReplays _(frozen)_ | risingReplays | — | — | — | 654 | — | — | — |
 | gbFightingReplays _(frozen)_ | gbFightingReplays | — | — | — | 598 | — | — | — |
 | gbvsrReplay _(frozen)_ | gbvsrReplay | — | — | — | 123 | — | — | — |
@@ -49,8 +49,8 @@ that name a parser problem are `no-char`, `no-handle` and `slot-ambiguous`;
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | highLevelReplays | 0 | 0 | 0 | 3 | 85 | 0 | 5 | 1 | 0 | 0 | 0 |
 | kakuken | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel | 0 | 0 | 0 | 126 | 50 | 1 | 20 | 0 | 1 | 0 | 0 |
-| yumegiwa | 0 | 0 | 0 | 10 | 117 | 0 | 2 | 0 | 0 | 0 | 0 |
+| gbvsReplayChannel | 0 | 0 | 0 | 126 | 50 | 1 | 20 | 1 | 1 | 0 | 0 |
+| yumegiwa | 0 | 0 | 0 | 10 | 118 | 0 | 2 | 0 | 0 | 0 | 0 |
 
 ## Slot order, per intake — both sides tallied
 
@@ -62,7 +62,7 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 18908 | 0 | 2 | 6 (0.0%) | 18910 |
+| highLevelReplays | handle-outside | 18926 | 0 | 2 | 6 (0.0%) | 18928 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
 | gbvsReplayChannel | handle-first-bare | 415 | 1 | 3114 | 9 (0.3%) | 3530 |
 | yumegiwa | handle-outside | 1812 | 0 | 0 | 1 (0.1%) | 1812 |
@@ -79,7 +79,7 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7037 | 1650 | 535 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7046 | 1650 | 535 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
@@ -87,14 +87,14 @@ single-pairing sessions (recon 2026-09-29).
 | kakuken · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1483 | 230 | 0 |
 | gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 65 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 24 | 23 | 18 |
+| gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 24 | 24 | 18 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 560 | 228 | 0 |
 | yumegiwa · match-shaped misses | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
-| yumegiwa · other misses | 0 | 6 | 2 | 0 | 0 | 0 | 3 | 2 | 114 |
+| yumegiwa · other misses | 0 | 6 | 2 | 0 | 0 | 0 | 3 | 2 | 115 |
 
 ## Handles
 
-- word count per side: 1 → 24955 · 2 → 1122 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- word count per side: 1 → 24972 · 2 → 1123 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
 - 303 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
@@ -138,9 +138,9 @@ identity, not a verdict: a rematch is a legitimate collision, so nothing is drop
 
 ## EX marks, skins, and the release floor
 
-- EX mode (Ver 2.20; Gran, Djeeta, Narmaya): **306** channel side(s) and 0 catalogue side(s) carry a valid mark; 0 mark(s) refused (wrong fighter or before 2.20 — listed in the residue). The mark is POSITIVE
+- EX mode (Ver 2.20; Gran, Djeeta, Narmaya): **307** channel side(s) and 0 catalogue side(s) carry a valid mark; 0 mark(s) refused (wrong fighter or before 2.20 — listed in the residue). The mark is POSITIVE
   evidence only: an unmarked record is unknown, never base.
-- skins stripped from fighter slots: B.Butterfly×571, Crimson Bomber×237, Lady Serenity×183, Sinborne Redeemer×93, Indigo Witch×89, Summer×80, M.M. L∞k Up×61, Diamond Heart×59, No Fear, No Gain×49, Knight of Passion×32, Knight's Finery×29, Arbitrator of the Shore×15, Reverent Attire×9, Conqueror's Carapace×8, Sumer×3, L.Serenity×3, INdigo Witch×2, Spooky Vicky×1
+- skins stripped from fighter slots: B.Butterfly×571, Crimson Bomber×237, Lady Serenity×183, Sinborne Redeemer×93, Indigo Witch×89, Summer×80, M.M. L∞k Up×61, Diamond Heart×59, No Fear, No Gain×49, Knight of Passion×32, Knight's Finery×29, Arbitrator of the Shore×16, Reverent Attire×9, Conqueror's Carapace×8, Sumer×3, L.Serenity×3, INdigo Witch×2, Spooky Vicky×1
 - refused by the release floor (a fighter before they shipped): 0 sampled, 0 catalogue row(s)
 
 ## Registry invariant — no player is a fighter
@@ -150,7 +150,7 @@ Held for review: none.
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-99 events with placements read; 70 of 2933 registry players carry a title (91 wins). 7 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+99 events with placements read; 70 of 2934 registry players carry a title (91 wins). 7 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `kojicoco` 8W/3R · `skyll` 7W/4R · `gamera` 5W/5R · `space` 7W/3R · `zane` 4W/6R · `socky` 3W/6R · `blueskyguybsg` 1W/7R · `zangief-dream` 4W/4R · `elsa` 3W/2R · `fitizen` 3W/2R · `monarch` 4W/1R · `shio` 3W/2R · `xerom` 3W/2R · `zippy` 3W/2R · `tororo` 3W/1R · `pixi` 1W/2R · `zenith` 1W/2R · `arkangel` 1W/1R · `bepaw` 1W/1R · `dragoi` 2W/0R · `fukunaga` 1W/1R · `goenitz` 1W/1R · `kasausagi` 2W/0R · `ren` 0W/2R · `rookies` 2W/0R · `ryazo` 2W/0R · `scavengerz` 1W/1R · `tyurara` 1W/1R · `vivi` 1W/1R · `wavie` 1W/1R · `whh` 0W/2R · `aarondamac` 1W/0R · `ammysensei` 0W/1R · `artorias` 1W/0R · `bonsai` 0W/1R · `cals` 0W/1R · `coach-steve` 0W/1R · `debagame` 1W/0R · `default` 0W/1R · `desangel213` 0W/1R · `dudeakoff` 0W/1R · `framework` 0W/1R · `gobou` 0W/1R · `havaniceday` 0W/1R · `incendiate` 1W/0R · `insurgent` 1W/0R · `kosame` 1W/0R · `ladewaybac` 1W/0R · `lucar` 0W/1R · `mfh` 0W/1R · `minatocco` 0W/1R · `miraias` 0W/1R · `mirri` 1W/0R · `naiwang` 0W/1R · `nyan-derthal` 0W/1R · `nyantic` 0W/1R · `raz` 0W/1R · `real-ice` 0W/1R · `releasebogus` 1W/0R · `saltz` 0W/1R · `satoshiixrd` 0W/1R · `senpaispyder` 1W/0R · `shinchire` 0W/1R · `shinku` 1W/0R · `shirou` 0W/1R · `sho-san` 0W/1R · `sonic-san` 0W/1R · `tako` 1W/0R · `teiga` 0W/1R · `tenuredmule` 0W/1R
 
@@ -195,8 +195,9 @@ approximate shape; this is the precise version, straight from the parser.
 - `3Tza306uUm8` no-vs: GBVSR:🔥Katalina 2.5 RoundUp | High Level Gameplay🔥
 - `j3Gk6lSoYd4` no-vs: GBVSR:🔥Seox 2.5 RoundUp | High Level Gameplay🔥
 
-**gbvsReplayChannel** — 50
+**gbvsReplayChannel** — 51
 
+- `tg__EDFab90` no-handle: GBVSR High Level Gameplay Gran Beatrix VS Testarossa 2B
 - `1eU31TZYlFg` no-char: GBVSR High Level Gameplay Hiiragi Grimnar VS Tako ID
 - `9tuwoJ1qdR0` no-vs: GBVSR Tako Showcases ID And Looks Great
 - `Kq5wZg3ZGbE` no-vs: Grandblue Fantasy Versus Rising Id Character Reveal And Gameplay Trailer!!
@@ -206,7 +207,6 @@ approximate shape; this is the precise version, straight from the parser.
 - `yb_AZmo09Vg` no-vs: GBVSR High Level Gameplay Gamera Tries Meg
 - `gL_0MzHC0CM` no-vs: GBVSR High Level Gameplay Ktang Show Off Meg!!
 - `Zf3wzdibtPI` no-char: GBVSR High Level Gameplay Koyao Narmaya VS Jin Catalina
-- `yRcN0slsOWA` no-char: GBVSR High Level Gameplay Tahichi Metera VS Osakana Beeblzebub
 
 **yumegiwa** — 4
 
@@ -222,7 +222,7 @@ line with its literal text, instead of vanishing into a silently shorter side.
 
 RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a rank-shaped token ("#1 Ranked", "Rank 1st", "Rank TOP", "HIGH RANK", a bare "#2"). Zero means every measured spelling was stripped on the rows the parser rejected; a non-zero line names the spelling to add.
 
-- 104× `No`
+- 105× `No`
 - 32× `Roundup`
 - 11× `RoundUp`
 - 4× `Channel Sub Like A Thon Pt Watch Like Enjoy`
@@ -262,7 +262,7 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 1× `Framework VsHinokino`
 - 1× `Gamera Finally Tries`
 - 1× `Gamera Lady Serenity`
-- … 67 more
+- … 68 more
 
 ## Replay Theater cross-check
 
@@ -342,4 +342,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-11T02:57:23.032Z_
+_Generated 2026-12-12T02:55:17.037Z_
