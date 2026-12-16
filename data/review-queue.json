@@ -4798,6 +4798,35 @@
     }
   },
   {
+    "id": "xyoD57Y62Ds",
+    "kind": "duplicate-candidate",
+    "channel": "highLevelReplays",
+    "title": "GBVSR: Hursix (Narmaya) Vs Sushi (Lucilius) | High Level Gameplay.",
+    "publishedAt": "2024-01-18T19:00:33Z",
+    "durationSec": 385,
+    "handles": [
+      "Hursix",
+      "Sushi"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "hursix",
+          "sushi"
+        ],
+        "characters": [
+          "lucilius",
+          "narmaya"
+        ],
+        "playedOn": "2024-01-18"
+      },
+      "ids": [
+        "xyoD57Y62Ds",
+        "0AcVpX93Jb4"
+      ]
+    }
+  },
+  {
     "id": "_u4rv0mWkg8@5347",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

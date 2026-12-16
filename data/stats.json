@@ -1,11 +1,11 @@
 {
   "totals": {
-    "replays": 16500,
+    "replays": 16551,
     "characters": 40,
-    "players": 2935,
+    "players": 2936,
     "byPatch": {
       "1.0": 820,
-      "1.1": 728,
+      "1.1": 778,
       "1.21": 911,
       "1.30": 990,
       "1.40": 222,
@@ -26,50 +26,50 @@
       "2.40": 824,
       "2.50": 398,
       "2.51": 2209,
-      "2.60": 1053
+      "2.60": 1054
     }
   },
   "characterUsage": {
-    "djeeta": 943,
-    "vira": 1221,
-    "2b": 1046,
-    "yuel": 922,
+    "ladiva": 790,
+    "2b": 1047,
+    "djeeta": 944,
+    "vira": 1222,
+    "yuel": 925,
     "galleon": 786,
     "vane": 624,
-    "cagliostro": 1209,
+    "cagliostro": 1211,
     "beatrix": 1261,
-    "katalina": 801,
-    "zeta": 1055,
+    "katalina": 803,
+    "zeta": 1062,
     "ferry": 802,
     "wilnas": 513,
     "ilsa": 338,
-    "lowain": 615,
-    "ladiva": 786,
-    "narmaya": 1833,
+    "lowain": 621,
+    "narmaya": 1845,
     "versusia": 825,
     "anila": 765,
-    "beelzebub": 840,
-    "belial": 1054,
-    "anre": 425,
-    "metera": 1131,
+    "beelzebub": 843,
+    "belial": 1057,
+    "anre": 428,
+    "metera": 1133,
     "vikala": 671,
-    "charlotta": 759,
-    "avatar-belial": 952,
+    "charlotta": 761,
+    "avatar-belial": 953,
     "meg": 326,
-    "soriz": 938,
-    "seox": 802,
-    "lancelot": 620,
-    "nier": 871,
-    "lucilius": 1184,
+    "soriz": 943,
+    "seox": 809,
+    "lancelot": 623,
+    "nier": 877,
+    "lucilius": 1197,
     "zooey": 797,
-    "percival": 587,
-    "grimnir": 628,
-    "gran": 784,
+    "percival": 588,
+    "grimnir": 629,
+    "gran": 786,
     "sandalphon": 534,
-    "siegfried": 1074,
+    "siegfried": 1081,
     "eustace": 610,
     "id": 190,
-    "vaseraga": 998
+    "vaseraga": 1002
   },
   "byPatchUsage": {
     "1.0": {
@@ -103,35 +103,35 @@
       "eustace": 29
     },
     "1.1": {
-      "metera": 58,
-      "vira": 51,
-      "siegfried": 50,
-      "gran": 43,
-      "belial": 52,
-      "beelzebub": 43,
-      "vaseraga": 50,
+      "metera": 60,
+      "vira": 52,
+      "siegfried": 57,
+      "gran": 45,
+      "belial": 55,
+      "beelzebub": 46,
+      "vaseraga": 54,
       "anila": 31,
-      "lancelot": 48,
+      "lancelot": 51,
       "zooey": 47,
-      "nier": 71,
-      "cagliostro": 48,
-      "yuel": 47,
-      "zeta": 58,
+      "nier": 77,
+      "cagliostro": 50,
+      "yuel": 50,
+      "zeta": 65,
       "eustace": 25,
       "ferry": 23,
-      "ladiva": 65,
-      "narmaya": 96,
-      "lucilius": 127,
-      "anre": 33,
-      "avatar-belial": 30,
-      "soriz": 51,
-      "charlotta": 43,
-      "lowain": 39,
-      "djeeta": 78,
-      "katalina": 32,
-      "seox": 66,
-      "percival": 32,
-      "grimnir": 21
+      "ladiva": 68,
+      "narmaya": 108,
+      "lucilius": 140,
+      "anre": 36,
+      "avatar-belial": 31,
+      "soriz": 56,
+      "charlotta": 45,
+      "lowain": 45,
+      "djeeta": 79,
+      "katalina": 34,
+      "seox": 73,
+      "percival": 33,
+      "grimnir": 22
     },
     "1.21": {
       "percival": 33,
@@ -869,9 +869,10 @@
       "anre": 31
     },
     "2.60": {
+      "ladiva": 32,
+      "2b": 53,
       "djeeta": 75,
       "vira": 101,
-      "2b": 52,
       "yuel": 44,
       "galleon": 121,
       "vane": 39,
@@ -883,7 +884,6 @@
       "wilnas": 46,
       "ilsa": 47,
       "lowain": 37,
-      "ladiva": 31,
       "narmaya": 95,
       "versusia": 63,
       "anila": 50,
@@ -928,14 +928,18 @@
     "8687": {
       "metera": 1
     },
+    "shark-movie": {
+      "ladiva": 21,
+      "meg": 1
+    },
+    "tes": {
+      "2b": 72
+    },
     "gabugabu": {
       "djeeta": 63
     },
     "chip": {
       "vira": 12
-    },
-    "tes": {
-      "2b": 71
     },
     "seokang": {
       "yuel": 27
@@ -960,7 +964,7 @@
     "goenitz": {
       "beatrix": 3,
       "belial": 61,
-      "gran": 139,
+      "gran": 140,
       "djeeta": 101,
       "ladiva": 1,
       "ilsa": 3,
@@ -1007,7 +1011,7 @@
       "beatrix": 5
     },
     "shosan": {
-      "zeta": 355,
+      "zeta": 358,
       "djeeta": 1,
       "meg": 1,
       "lancelot": 3,
@@ -1040,7 +1044,7 @@
     "tororo": {
       "lowain": 14,
       "seox": 4,
-      "siegfried": 74,
+      "siegfried": 76,
       "percival": 165,
       "id": 2,
       "sandalphon": 29,
@@ -1074,7 +1078,7 @@
     },
     "virum": {
       "galleon": 27,
-      "percival": 28
+      "percival": 29
     },
     "lazyruin": {
       "galleon": 66,
@@ -1120,7 +1124,7 @@
       "katalina": 24
     },
     "shutorato": {
-      "beelzebub": 154,
+      "beelzebub": 156,
       "soriz": 2
     },
     "cuayo": {
@@ -1136,15 +1140,15 @@
       "belial": 8,
       "avatar-belial": 11,
       "charlotta": 8,
-      "seox": 14,
+      "seox": 15,
       "beatrix": 5,
       "lucilius": 1,
       "anre": 1,
       "anila": 1
     },
     "osakanasan": {
-      "anre": 115,
-      "beelzebub": 102,
+      "anre": 117,
+      "beelzebub": 103,
       "belial": 52,
       "siegfried": 8,
       "2b": 1,
@@ -1161,7 +1165,7 @@
       "vane": 3,
       "grimnir": 11,
       "seox": 1,
-      "lucilius": 1
+      "lucilius": 4
     },
     "waow": {
       "metera": 2
@@ -1390,7 +1394,7 @@
       "charlotta": 7
     },
     "yamana": {
-      "gran": 106,
+      "gran": 107,
       "djeeta": 11,
       "seox": 1
     },
@@ -1494,7 +1498,7 @@
       "wilnas": 3,
       "galleon": 1,
       "siegfried": 2,
-      "lucilius": 2
+      "lucilius": 3
     },
     "topshoota": {
       "anre": 2,
@@ -1555,7 +1559,7 @@
       "vira": 1
     },
     "koyao": {
-      "narmaya": 544,
+      "narmaya": 548,
       "vira": 15,
       "anila": 9,
       "galleon": 4,
@@ -1563,7 +1567,7 @@
       "metera": 1,
       "sandalphon": 2,
       "djeeta": 2,
-      "lucilius": 2
+      "lucilius": 3
     },
     "kamura-suzuri": {
       "galleon": 80,
@@ -1601,7 +1605,7 @@
       "katalina": 1,
       "avatar-belial": 4,
       "yuel": 1,
-      "lucilius": 8,
+      "lucilius": 9,
       "vane": 10,
       "vira": 1,
       "2b": 12
@@ -1798,7 +1802,7 @@
       "sandalphon": 3
     },
     "yuutyaso": {
-      "yuel": 78,
+      "yuel": 79,
       "belial": 23,
       "katalina": 1
     },
@@ -1824,7 +1828,7 @@
       "meg": 5
     },
     "hursix": {
-      "narmaya": 233,
+      "narmaya": 238,
       "sandalphon": 5,
       "zeta": 2
     },
@@ -1888,7 +1892,7 @@
       "metera": 1
     },
     "masa": {
-      "lowain": 35,
+      "lowain": 36,
       "avatar-belial": 34,
       "vikala": 7,
       "katalina": 1,
@@ -1973,7 +1977,7 @@
       "wilnas": 2,
       "narmaya": 1,
       "metera": 42,
-      "seox": 35,
+      "seox": 38,
       "beatrix": 3,
       "versusia": 1,
       "lucilius": 9
@@ -2014,7 +2018,7 @@
     "debagame": {
       "eustace": 90,
       "lancelot": 6,
-      "vaseraga": 278,
+      "vaseraga": 280,
       "vane": 50,
       "ilsa": 6,
       "wilnas": 12,
@@ -2076,7 +2080,7 @@
       "vikala": 99,
       "lucilius": 1,
       "gran": 2,
-      "nier": 67
+      "nier": 69
     },
     "miraias": {
       "eustace": 38,
@@ -2378,7 +2382,7 @@
       "vane": 1
     },
     "tuhojuho": {
-      "yuel": 55
+      "yuel": 56
     },
     "albi-vireo": {
       "gran": 1
@@ -2462,10 +2466,6 @@
     },
     "obama-gaming": {
       "vaseraga": 26
-    },
-    "shark-movie": {
-      "ladiva": 20,
-      "meg": 1
     },
     "struggler": {
       "lucilius": 5,
@@ -2583,7 +2583,7 @@
     "jubim": {
       "wilnas": 11,
       "siegfried": 15,
-      "anre": 38,
+      "anre": 39,
       "vane": 10,
       "lucilius": 1,
       "seox": 3
@@ -2595,7 +2595,7 @@
       "versusia": 13
     },
     "ankokushiranui": {
-      "djeeta": 24,
+      "djeeta": 25,
       "versusia": 56,
       "meg": 9,
       "ferry": 12,
@@ -2604,7 +2604,7 @@
       "beatrix": 5
     },
     "senkaru": {
-      "soriz": 50,
+      "soriz": 51,
       "wilnas": 5
     },
     "ktg": {
@@ -2646,7 +2646,7 @@
       "katalina": 31
     },
     "sharkmovie": {
-      "ladiva": 168,
+      "ladiva": 169,
       "meg": 5
     },
     "whh": {
@@ -2690,7 +2690,7 @@
       "ladiva": 22
     },
     "beesu": {
-      "belial": 58,
+      "belial": 61,
       "siegfried": 10
     },
     "fukiage": {
@@ -2781,7 +2781,7 @@
     },
     "socky": {
       "lowain": 8,
-      "seox": 3,
+      "seox": 4,
       "katalina": 27,
       "charlotta": 11,
       "vikala": 1,
@@ -2915,7 +2915,7 @@
       "zeta": 3
     },
     "sorix": {
-      "soriz": 78,
+      "soriz": 79,
       "meg": 1
     },
     "d4rkfall": {
@@ -2957,7 +2957,7 @@
       "id": 1
     },
     "buchinuki": {
-      "soriz": 107,
+      "soriz": 109,
       "vira": 7,
       "siegfried": 4,
       "meg": 3,
@@ -3013,7 +3013,7 @@
       "beatrix": 12,
       "anila": 17,
       "vane": 2,
-      "lucilius": 4,
+      "lucilius": 5,
       "zooey": 5,
       "nier": 2
     },
@@ -3032,7 +3032,7 @@
       "beatrix": 2,
       "katalina": 1,
       "2b": 1,
-      "lucilius": 1,
+      "lucilius": 2,
       "nier": 5
     },
     "tubie": {
@@ -3170,7 +3170,7 @@
       "percival": 8
     },
     "freesia": {
-      "lowain": 64,
+      "lowain": 66,
       "beatrix": 1,
       "seox": 1
     },
@@ -3584,7 +3584,7 @@
     },
     "rem": {
       "siegfried": 2,
-      "narmaya": 13
+      "narmaya": 15
     },
     "kedama": {
       "ferry": 3
@@ -4444,7 +4444,7 @@
     },
     "gobou": {
       "wilnas": 1,
-      "ladiva": 51,
+      "ladiva": 53,
       "vikala": 1,
       "lucilius": 2,
       "anre": 3
@@ -4463,7 +4463,7 @@
     "sonic-san": {
       "belial": 5,
       "gran": 14,
-      "siegfried": 19,
+      "siegfried": 20,
       "beatrix": 1,
       "katalina": 1,
       "percival": 1
@@ -4929,7 +4929,7 @@
       "anre": 23
     },
     "fusilero": {
-      "zeta": 15,
+      "zeta": 17,
       "siegfried": 3,
       "lowain": 1,
       "beatrix": 8,
@@ -5031,7 +5031,7 @@
       "soriz": 1
     },
     "yoshita": {
-      "cagliostro": 6
+      "cagliostro": 7
     },
     "es": {
       "grimnir": 1
@@ -5179,7 +5179,7 @@
     "fukunaga": {
       "versusia": 41,
       "lowain": 2,
-      "lancelot": 41
+      "lancelot": 42
     },
     "あ": {
       "narmaya": 1
@@ -5258,7 +5258,7 @@
       "ladiva": 4
     },
     "matthew": {
-      "lowain": 58
+      "lowain": 61
     },
     "guta": {
       "vaseraga": 8
@@ -5332,7 +5332,7 @@
       "belial": 1
     },
     "hooveric": {
-      "vaseraga": 4
+      "vaseraga": 5
     },
     "icecold": {
       "beatrix": 1
@@ -5639,7 +5639,7 @@
     },
     "shinku": {
       "meg": 6,
-      "vira": 57,
+      "vira": 58,
       "beatrix": 31,
       "sandalphon": 2,
       "vikala": 5,
@@ -6266,7 +6266,7 @@
       "ferry": 1
     },
     "prof-nekotech": {
-      "metera": 55
+      "metera": 56
     },
     "katuse": {
       "eustace": 1
@@ -6518,7 +6518,7 @@
     },
     "fitizen": {
       "beatrix": 8,
-      "siegfried": 3,
+      "siegfried": 5,
       "djeeta": 1
     },
     "pepe-uehara": {
@@ -6992,7 +6992,7 @@
       "2b": 1
     },
     "dakawalf": {
-      "lancelot": 3
+      "lancelot": 4
     },
     "horo": {
       "yuel": 10
@@ -7565,7 +7565,7 @@
       "yuel": 2
     },
     "elodius": {
-      "zeta": 88
+      "zeta": 90
     },
     "tribek": {
       "vikala": 1
@@ -7918,7 +7918,7 @@
       "vikala": 1
     },
     "wavie": {
-      "cagliostro": 45,
+      "cagliostro": 46,
       "anre": 13,
       "beatrix": 1,
       "belial": 6,
@@ -8584,7 +8584,7 @@
       "ferry": 4
     },
     "yuseongcha": {
-      "grimnir": 25,
+      "grimnir": 26,
       "2b": 1,
       "siegfried": 1,
       "seox": 1
@@ -9390,11 +9390,11 @@
       "versusia": 1,
       "beatrix": 3,
       "vane": 1,
-      "metera": 10,
+      "metera": 11,
       "vira": 11,
       "2b": 5,
       "lucilius": 15,
-      "nier": 8
+      "nier": 11
     },
     "seles": {
       "belial": 1
@@ -9517,7 +9517,7 @@
       "lucilius": 3
     },
     "zaragi": {
-      "vaseraga": 2,
+      "vaseraga": 3,
       "siegfried": 5
     },
     "nevir": {
@@ -9561,7 +9561,7 @@
       "cagliostro": 10
     },
     "dotmp4": {
-      "yuel": 8
+      "yuel": 9
     },
     "fireshocky": {
       "cagliostro": 3
@@ -9694,7 +9694,7 @@
       "avatar-belial": 3
     },
     "tamachan": {
-      "nier": 9
+      "nier": 10
     },
     "kuma": {
       "ferry": 5
@@ -9992,15 +9992,15 @@
     },
     "sushi": {
       "anila": 5,
-      "lucilius": 42,
+      "lucilius": 45,
       "vane": 2,
       "seox": 2,
       "zeta": 14,
       "2b": 19,
       "charlotta": 2,
-      "avatar-belial": 37,
+      "avatar-belial": 38,
       "belial": 4,
-      "siegfried": 8,
+      "siegfried": 9,
       "djeeta": 1,
       "vaseraga": 1,
       "soriz": 1,
@@ -10109,7 +10109,7 @@
     },
     "veloc": {
       "lucilius": 3,
-      "narmaya": 3
+      "narmaya": 4
     },
     "karasu": {
       "zeta": 2
@@ -10390,7 +10390,7 @@
     "otonose": {
       "belial": 13,
       "2b": 7,
-      "lucilius": 1,
+      "lucilius": 2,
       "cagliostro": 1
     },
     "deathcraft": {
@@ -10507,7 +10507,7 @@
     },
     "churara": {
       "2b": 3,
-      "katalina": 10
+      "katalina": 11
     },
     "konun": {
       "zeta": 3
@@ -10683,7 +10683,7 @@
       "vira": 1
     },
     "hishow": {
-      "seox": 3,
+      "seox": 5,
       "siegfried": 3,
       "belial": 7
     },
@@ -10814,7 +10814,7 @@
       "avatar-belial": 2
     },
     "hamsalad": {
-      "charlotta": 1
+      "charlotta": 3
     },
     "tempestnyc": {
       "belial": 17
@@ -10846,7 +10846,7 @@
     },
     "nathan": {
       "djeeta": 2,
-      "katalina": 2
+      "katalina": 3
     },
     "xypher": {
       "nier": 1
@@ -10864,7 +10864,7 @@
       "eustace": 2
     },
     "score": {
-      "lancelot": 23,
+      "lancelot": 24,
       "lucilius": 1,
       "grimnir": 2
     },
@@ -10884,7 +10884,7 @@
       "lucilius": 2
     },
     "dn7": {
-      "lucilius": 2,
+      "lucilius": 3,
       "siegfried": 2,
       "seox": 2
     },
@@ -10923,6 +10923,9 @@
     "kohaku": {
       "belial": 1,
       "eustace": 6
+    },
+    "darkrai": {
+      "soriz": 5
     },
     "talrye": {
       "lowain": 1
@@ -11000,6 +11003,9 @@
     "high-level-hoochoo": {
       "lucilius": 1
     },
+    "raku": {
+      "siegfried": 1
+    },
     "nanamaru": {
       "charlotta": 4
     },
@@ -11040,9 +11046,6 @@
     "kr-wrestlingman": {
       "lucilius": 1,
       "narmaya": 1
-    },
-    "darkrai": {
-      "soriz": 4
     },
     "jayhan07": {
       "seox": 1

@@ -4149,7 +4149,12 @@
   },
   {
     "id": "hamsalad",
-    "handle": "Hamsalad"
+    "handle": "HamSalad",
+    "extra": {
+      "aliases": [
+        "Hamsalad"
+      ]
+    }
   },
   {
     "id": "hamshoot",
@@ -9372,6 +9377,10 @@
   {
     "id": "raison",
     "handle": "Raison"
+  },
+  {
+    "id": "raku",
+    "handle": "Raku"
   },
   {
     "id": "rakuritsu",
