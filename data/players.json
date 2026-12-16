@@ -3538,7 +3538,12 @@
   },
   {
     "id": "gabugabu",
-    "handle": "Gabugabu"
+    "handle": "Gabugabu",
+    "extra": {
+      "aliases": [
+        "GabuGabu"
+      ]
+    }
   },
   {
     "id": "gack",
@@ -4144,12 +4149,7 @@
   },
   {
     "id": "hamsalad",
-    "handle": "HamSalad",
-    "extra": {
-      "aliases": [
-        "Hamsalad"
-      ]
-    }
+    "handle": "Hamsalad"
   },
   {
     "id": "hamshoot",
@@ -4687,7 +4687,12 @@
   },
   {
     "id": "hyuki",
-    "handle": "hyuki"
+    "handle": "hyuki",
+    "extra": {
+      "aliases": [
+        "Hyuki"
+      ]
+    }
   },
   {
     "id": "i-m-bad-at-this",
@@ -9367,10 +9372,6 @@
   {
     "id": "raison",
     "handle": "Raison"
-  },
-  {
-    "id": "raku",
-    "handle": "Raku"
   },
   {
     "id": "rakuritsu",
