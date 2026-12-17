@@ -1083,35 +1083,6 @@
     }
   },
   {
-    "id": "OzBH5_zUSg4",
-    "kind": "duplicate-candidate",
-    "channel": "highLevelReplays",
-    "title": "GBVSR:🔥GS | gamera (Ilsa) Vs IBSG | Rookies (Seox)🔥| High Level Gameplay.",
-    "publishedAt": "2026-02-10T22:30:06Z",
-    "durationSec": 499,
-    "handles": [
-      "gamera",
-      "Rookies"
-    ],
-    "duplicates": {
-      "signature": {
-        "players": [
-          "gamera",
-          "rookies"
-        ],
-        "characters": [
-          "ilsa",
-          "seox"
-        ],
-        "playedOn": "2026-02-10"
-      },
-      "ids": [
-        "OzBH5_zUSg4",
-        "z6cTbLNs-k8"
-      ]
-    }
-  },
-  {
     "id": "8HvaDkvh0y4@2362",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

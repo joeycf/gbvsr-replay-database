@@ -547,10 +547,6 @@
     "handle": "Anpan"
   },
   {
-    "id": "ans",
-    "handle": "Ans"
-  },
-  {
     "id": "ante",
     "handle": "Ante"
   },
@@ -1225,10 +1221,6 @@
     }
   },
   {
-    "id": "black-jack",
-    "handle": "Black Jack"
-  },
-  {
     "id": "blackace",
     "handle": "BlackAce"
   },
@@ -1793,10 +1785,6 @@
     "handle": "Chaihane"
   },
   {
-    "id": "chaineru",
-    "handle": "Chaineru"
-  },
-  {
     "id": "chair",
     "handle": "Chair"
   },
@@ -1837,10 +1825,6 @@
   {
     "id": "cheily",
     "handle": "cheily"
-  },
-  {
-    "id": "cheval",
-    "handle": "Cheval"
   },
   {
     "id": "chihaya",
@@ -2737,10 +2721,6 @@
     }
   },
   {
-    "id": "dragunnov",
-    "handle": "Dragunnov"
-  },
-  {
     "id": "dragunnove",
     "handle": "Dragunnove"
   },
@@ -3013,10 +2993,6 @@
     "handle": "Eruchan"
   },
   {
-    "id": "es",
-    "handle": "ES"
-  },
-  {
     "id": "esh",
     "handle": "ESH"
   },
@@ -3138,10 +3114,6 @@
     "handle": "Feiwu"
   },
   {
-    "id": "fenomeno",
-    "handle": "Fenomeno"
-  },
-  {
     "id": "ferry-slil-tier3",
     "handle": "Ferry'sLil'Tier3"
   },
@@ -3231,6 +3203,10 @@
   {
     "id": "flareon",
     "handle": "Flareon"
+  },
+  {
+    "id": "flash-damage",
+    "handle": "Flash Damage"
   },
   {
     "id": "fling",
@@ -3369,10 +3345,6 @@
   {
     "id": "fromc",
     "handle": "FromC"
-  },
-  {
-    "id": "frozen",
-    "handle": "Frozen"
   },
   {
     "id": "ftank",
@@ -3703,10 +3675,6 @@
   {
     "id": "gbx",
     "handle": "GBX"
-  },
-  {
-    "id": "gcf-miidas",
-    "handle": "GCF Miidas"
   },
   {
     "id": "gecko",
@@ -4171,6 +4139,10 @@
   {
     "id": "haphazard",
     "handle": "Haphazard"
+  },
+  {
+    "id": "har3ch1",
+    "handle": "Har3ch1"
   },
   {
     "id": "hard-scarr",
@@ -4781,7 +4753,12 @@
   },
   {
     "id": "ignis",
-    "handle": "Ignis"
+    "handle": "Ignis",
+    "extra": {
+      "aliases": [
+        "ignis"
+      ]
+    }
   },
   {
     "id": "igniz-lee",
@@ -4947,8 +4924,7 @@
     "handle": "IronGod",
     "extra": {
       "aliases": [
-        "Irongod",
-        "IRONGOD"
+        "Irongod"
       ]
     }
   },
@@ -5544,16 +5520,8 @@
     "handle": "Karasu"
   },
   {
-    "id": "karena",
-    "handle": "Karena"
-  },
-  {
     "id": "kari",
     "handle": "Kari"
-  },
-  {
-    "id": "karly",
-    "handle": "Karly"
   },
   {
     "id": "karn144",
@@ -6640,10 +6608,6 @@
     }
   },
   {
-    "id": "linn",
-    "handle": "Linn"
-  },
-  {
     "id": "linnie",
     "handle": "Linnie"
   },
@@ -6665,10 +6629,10 @@
   },
   {
     "id": "llon",
-    "handle": "LLON",
+    "handle": "LLOn",
     "extra": {
       "aliases": [
-        "LLOn",
+        "LLON",
         "LLon"
       ]
     }
@@ -6831,10 +6795,6 @@
     "handle": "LUEshi"
   },
   {
-    "id": "luga",
-    "handle": "Luga"
-  },
-  {
     "id": "luka",
     "handle": "Luka"
   },
@@ -6913,10 +6873,6 @@
   {
     "id": "macho",
     "handle": "Macho"
-  },
-  {
-    "id": "mackrom",
-    "handle": "Mackrom"
   },
   {
     "id": "macmens",
@@ -7120,10 +7076,6 @@
   {
     "id": "masu",
     "handle": "MASU"
-  },
-  {
-    "id": "matocon",
-    "handle": "Matocon"
   },
   {
     "id": "matthew",
@@ -7425,12 +7377,7 @@
   },
   {
     "id": "mikon",
-    "handle": "Mikon",
-    "extra": {
-      "aliases": [
-        "MIKON"
-      ]
-    }
+    "handle": "Mikon"
   },
   {
     "id": "milanesa",
@@ -7778,10 +7725,6 @@
     "handle": "Mr. Fisher Price"
   },
   {
-    "id": "mr-mie",
-    "handle": "Mr Mie"
-  },
-  {
     "id": "mr-victe",
     "handle": "MR.VicTE",
     "extra": {
@@ -7858,10 +7801,10 @@
   },
   {
     "id": "mx",
-    "handle": "Mx",
+    "handle": "mx",
     "extra": {
       "aliases": [
-        "mx"
+        "Mx"
       ]
     }
   },
@@ -8023,10 +7966,10 @@
   },
   {
     "id": "nauthiz",
-    "handle": "Nauthiz",
+    "handle": "nauthiz",
     "extra": {
       "aliases": [
-        "nauthiz"
+        "Nauthiz"
       ]
     }
   },
@@ -8265,10 +8208,6 @@
     "handle": "Nivera"
   },
   {
-    "id": "niwatori",
-    "handle": "Niwatori"
-  },
-  {
     "id": "no-netural",
     "handle": "No Netural?"
   },
@@ -8415,10 +8354,6 @@
       ]
     },
     "featured": true
-  },
-  {
-    "id": "nyantaka",
-    "handle": "Nyantaka"
   },
   {
     "id": "nyantic",
@@ -8700,10 +8635,6 @@
     "handle": "OSHAWA"
   },
   {
-    "id": "osofe",
-    "handle": "Osofe"
-  },
-  {
     "id": "osu-player",
     "handle": "OSU!PLAYER"
   },
@@ -8718,10 +8649,6 @@
   {
     "id": "otonose",
     "handle": "Otonose"
-  },
-  {
-    "id": "ouka",
-    "handle": "Ouka"
   },
   {
     "id": "ouro",
@@ -9049,10 +8976,6 @@
   {
     "id": "plumon-del-papel",
     "handle": "Plumon del papel"
-  },
-  {
-    "id": "pluswell",
-    "handle": "Pluswell"
   },
   {
     "id": "plutonio",
@@ -10288,10 +10211,6 @@
     "featured": true
   },
   {
-    "id": "satou",
-    "handle": "Satou"
-  },
-  {
     "id": "saturn",
     "handle": "Saturn"
   },
@@ -10639,10 +10558,6 @@
   {
     "id": "shimisaba",
     "handle": "Shimisaba"
-  },
-  {
-    "id": "shincas",
-    "handle": "shincas"
   },
   {
     "id": "shinchas",
@@ -11722,10 +11637,6 @@
     "handle": "SX"
   },
   {
-    "id": "syaro",
-    "handle": "Syaro"
-  },
-  {
     "id": "sylvantine",
     "handle": "Sylvantine"
   },
@@ -12136,10 +12047,6 @@
     "handle": "tetsuhaato"
   },
   {
-    "id": "tetsuo",
-    "handle": "Tetsuo"
-  },
-  {
     "id": "tevin",
     "handle": "Tevin"
   },
@@ -12342,10 +12249,6 @@
   {
     "id": "tokuiten",
     "handle": "Tokuiten"
-  },
-  {
-    "id": "tomeipowered",
-    "handle": "TomeiPowered"
   },
   {
     "id": "tomo",
@@ -12591,10 +12494,6 @@
   {
     "id": "tukkun",
     "handle": "Tukkun"
-  },
-  {
-    "id": "tukkunyt",
-    "handle": "TukkunYT"
   },
   {
     "id": "tunakan",
@@ -13069,10 +12968,6 @@
     "handle": "WHOA!"
   },
   {
-    "id": "wibbo",
-    "handle": "wibbo"
-  },
-  {
     "id": "wibboo",
     "handle": "wibboo",
     "extra": {
@@ -13091,12 +12986,7 @@
   },
   {
     "id": "wight-burns",
-    "handle": "Wight burns",
-    "extra": {
-      "aliases": [
-        "Wight Burns"
-      ]
-    }
+    "handle": "Wight burns"
   },
   {
     "id": "wightburns",
@@ -13494,10 +13384,6 @@
   {
     "id": "yusan",
     "handle": "Yusan"
-  },
-  {
-    "id": "yusan-san",
-    "handle": "Yusan-san"
   },
   {
     "id": "yuseong-cha",
@@ -14254,6 +14140,10 @@
     "handle": "てりたま"
   },
   {
+    "id": "トイ",
+    "handle": "ドイ"
+  },
+  {
     "id": "ときさみ",
     "handle": "ときざみ"
   },
@@ -14708,5 +14598,9 @@
   {
     "id": "高橋",
     "handle": "高橋"
+  },
+  {
+    "id": "黒崎コユキ",
+    "handle": "黒崎コユキ"
   }
 ]
