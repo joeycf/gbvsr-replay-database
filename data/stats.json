@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 16576,
+    "replays": 16579,
     "characters": 40,
     "players": 2940,
     "byPatch": {
@@ -26,20 +26,22 @@
       "2.40": 824,
       "2.50": 398,
       "2.51": 2209,
-      "2.60": 1079
+      "2.60": 1082
     }
   },
   "characterUsage": {
+    "yuel": 928,
+    "belial": 1063,
+    "narmaya": 1846,
+    "sandalphon": 539,
+    "galleon": 788,
     "avatar-belial": 956,
     "vira": 1226,
     "djeeta": 947,
-    "belial": 1061,
     "ladiva": 793,
-    "galleon": 787,
     "vikala": 672,
     "gran": 789,
     "beatrix": 1263,
-    "yuel": 927,
     "cagliostro": 1214,
     "wilnas": 515,
     "ilsa": 339,
@@ -47,7 +49,6 @@
     "anre": 429,
     "ferry": 803,
     "vaseraga": 1003,
-    "sandalphon": 538,
     "eustace": 612,
     "lucilius": 1198,
     "charlotta": 762,
@@ -60,7 +61,6 @@
     "2b": 1047,
     "vane": 624,
     "lowain": 621,
-    "narmaya": 1845,
     "versusia": 825,
     "anila": 765,
     "meg": 326,
@@ -869,16 +869,18 @@
       "anre": 31
     },
     "2.60": {
+      "yuel": 47,
+      "belial": 54,
+      "narmaya": 96,
+      "sandalphon": 41,
+      "galleon": 123,
       "avatar-belial": 72,
       "vira": 105,
       "djeeta": 78,
-      "belial": 52,
       "ladiva": 35,
-      "galleon": 122,
       "vikala": 35,
       "gran": 41,
       "beatrix": 72,
-      "yuel": 46,
       "cagliostro": 58,
       "wilnas": 48,
       "ilsa": 48,
@@ -886,7 +888,6 @@
       "anre": 29,
       "ferry": 47,
       "vaseraga": 41,
-      "sandalphon": 40,
       "eustace": 21,
       "lucilius": 51,
       "charlotta": 75,
@@ -899,7 +900,6 @@
       "2b": 53,
       "vane": 39,
       "lowain": 37,
-      "narmaya": 95,
       "versusia": 63,
       "anila": 50,
       "meg": 24,
@@ -927,6 +927,49 @@
     },
     "8687": {
       "metera": 1
+    },
+    "dokidoki": {
+      "yuel": 13,
+      "belial": 2,
+      "djeeta": 1
+    },
+    "furufuru": {
+      "belial": 39,
+      "vane": 1,
+      "avatar-belial": 3
+    },
+    "hursix": {
+      "narmaya": 239,
+      "sandalphon": 5,
+      "zeta": 2
+    },
+    "nauthiz": {
+      "sandalphon": 12,
+      "siegfried": 1
+    },
+    "kojicoco": {
+      "belial": 56,
+      "beatrix": 54,
+      "lowain": 1,
+      "djeeta": 7,
+      "zooey": 16,
+      "ferry": 9,
+      "nier": 11,
+      "ilsa": 1,
+      "cagliostro": 2,
+      "meg": 4,
+      "siegfried": 1,
+      "lancelot": 1,
+      "seox": 1,
+      "sandalphon": 9,
+      "katalina": 3,
+      "zeta": 2
+    },
+    "lazyruin": {
+      "galleon": 67,
+      "nier": 15,
+      "id": 2,
+      "versusia": 4
     },
     "アルカシ": {
       "avatar-belial": 40
@@ -975,11 +1018,6 @@
       "ilsa": 1,
       "belial": 5
     },
-    "dokidoki": {
-      "yuel": 12,
-      "belial": 2,
-      "djeeta": 1
-    },
     "pipipi": {
       "cagliostro": 291,
       "vikala": 52
@@ -997,11 +1035,6 @@
       "seox": 7,
       "meg": 1,
       "wilnas": 1
-    },
-    "furufuru": {
-      "belial": 38,
-      "vane": 1,
-      "avatar-belial": 3
     },
     "kazusa": {
       "id": 18,
@@ -1056,10 +1089,6 @@
     },
     "flash-damage": {
       "vaseraga": 1
-    },
-    "nauthiz": {
-      "sandalphon": 11,
-      "siegfried": 1
     },
     "トイ": {
       "cagliostro": 1
@@ -1247,12 +1276,6 @@
     "virum": {
       "galleon": 27,
       "percival": 29
-    },
-    "lazyruin": {
-      "galleon": 66,
-      "nier": 15,
-      "id": 2,
-      "versusia": 4
     },
     "paid-actor": {
       "djeeta": 2,
@@ -1544,24 +1567,6 @@
       "beatrix": 1,
       "vane": 1,
       "siegfried": 2
-    },
-    "kojicoco": {
-      "beatrix": 54,
-      "lowain": 1,
-      "djeeta": 7,
-      "zooey": 16,
-      "belial": 55,
-      "ferry": 9,
-      "nier": 11,
-      "ilsa": 1,
-      "cagliostro": 2,
-      "meg": 4,
-      "siegfried": 1,
-      "lancelot": 1,
-      "seox": 1,
-      "sandalphon": 9,
-      "katalina": 3,
-      "zeta": 2
     },
     "grande": {
       "lucilius": 268,
@@ -1940,11 +1945,6 @@
     "いくま": {
       "ilsa": 11,
       "meg": 5
-    },
-    "hursix": {
-      "narmaya": 238,
-      "sandalphon": 5,
-      "zeta": 2
     },
     "sod": {
       "wilnas": 6,
