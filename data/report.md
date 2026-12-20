@@ -1,6 +1,6 @@
 # GBVSR pipeline report
 
-- **16579** published records · **2940** players · **40** fighters
+- **16592** published records · **2940** players · **40** fighters
 - **246** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
 - **199** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -16,15 +16,15 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9610 | 9610 | 9516 | 9516 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9616 | 9616 | 9522 | 9522 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
-| gbvsReplayChannel | gbvsReplayChannel | 1970 | 1970 | 1770 | 1770 | 126 (120s) | 0 | 52 |
-| yumegiwa | yumegiwa | 1053 | 1053 | 923 | 923 | 10 (120s) | 0 | 4 |
+| gbvsReplayChannel | gbvsReplayChannel | 1971 | 1971 | 1771 | 1771 | 126 (120s) | 0 | 52 |
+| yumegiwa | yumegiwa | 1059 | 1059 | 929 | 929 | 10 (120s) | 0 | 4 |
 | risingReplays _(frozen)_ | risingReplays | — | — | — | 654 | — | — | — |
 | gbFightingReplays _(frozen)_ | gbFightingReplays | — | — | — | 598 | — | — | — |
 | gbvsrReplay _(frozen)_ | gbvsrReplay | — | — | — | 123 | — | — | — |
 | fgHighLevel _(frozen)_ | fgHighLevel | — | — | — | 186 | — | — | — |
-| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1851 | — | — | — |
+| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1851 | — | — | — |
 
 ### Index intake — Replay Theater
 
@@ -33,7 +33,10 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 pull succeeding — on any failure there is no dump, the committed records are carried
 against the pin, and the run stays green.
 
-The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1851** record(s), pin 1851. A quiet morning is the ordinary case here, not a failed one.
+Rebuilt from a **cursor delta**: 0 built this run, 1851 carried (add-only), **1851** total; pin 1851. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+
+Rows the build refused, counted never guessed: 0 placeholder handle(s) (`Unknown Player`, …), 0 before the 2023-12-11 Rising gate, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump, 0 naming a fighter before their release. EX labels: 0 side(s) marked, 0 refused.
+The fetch refused 0 ORIGINAL-GAME row(s) (the catalogue's one label covers both games; 43.8% of the full sweep at recon) and demoted 0 set-format tag(s) ("FT5") from events.
 
 ## Misses, per intake
 
@@ -59,10 +62,10 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 19030 | 0 | 2 | 6 (0.0%) | 19032 |
+| highLevelReplays | handle-outside | 19042 | 0 | 2 | 6 (0.0%) | 19044 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
-| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3124 | 9 (0.3%) | 3540 |
-| yumegiwa | handle-outside | 1846 | 0 | 0 | 1 (0.1%) | 1846 |
+| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3126 | 9 (0.3%) | 3542 |
+| yumegiwa | handle-outside | 1858 | 0 | 0 | 1 (0.1%) | 1858 |
 
 _On a `handle-first-bare` channel a `chars-outside` share means a side written
 _character-first — the channel's own inconsistency, read rather than guessed._
@@ -76,22 +79,22 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7092 | 1656 | 535 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7098 | 1656 | 535 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
 | kakuken · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kakuken · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1488 | 230 | 0 |
+| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1489 | 230 | 0 |
 | gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 65 | 0 | 0 | 0 | 0 | 0 |
 | gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 25 | 24 | 18 |
-| yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 571 | 234 | 0 |
+| yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 574 | 237 | 0 |
 | yumegiwa · match-shaped misses | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | yumegiwa · other misses | 0 | 6 | 2 | 0 | 0 | 0 | 3 | 2 | 115 |
 
 ## Handles
 
-- word count per side: 1 → 25112 · 2 → 1131 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- word count per side: 1 → 25138 · 2 → 1131 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
 - 306 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
@@ -138,7 +141,7 @@ identity, not a verdict: a rematch is a legitimate collision, so nothing is drop
 - EX mode (Ver 2.20; Gran, Djeeta, Narmaya): **309** channel side(s) and 0 catalogue side(s) carry a valid mark; 0 mark(s) refused (wrong fighter or before 2.20 — listed in the residue). The mark is POSITIVE
   evidence only: an unmarked record is unknown, never base.
 - skins stripped from fighter slots: B.Butterfly×571, Crimson Bomber×237, Lady Serenity×183, Sinborne Redeemer×93, Indigo Witch×89, Summer×80, M.M. L∞k Up×61, Diamond Heart×59, No Fear, No Gain×49, Knight of Passion×32, Knight's Finery×29, Arbitrator of the Shore×16, Reverent Attire×9, Conqueror's Carapace×8, Sumer×3, L.Serenity×3, INdigo Witch×2, Spooky Vicky×1
-- refused by the release floor (a fighter before they shipped): 0 sampled
+- refused by the release floor (a fighter before they shipped): 0 sampled, 0 catalogue row(s)
 
 ## Registry invariant — no player is a fighter
 
@@ -339,4 +342,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-19T15:15:01.375Z_
+_Generated 2026-12-20T15:29:31.269Z_
