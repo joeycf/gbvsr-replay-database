@@ -1,8 +1,8 @@
 # GBVSR pipeline report
 
-- **16611** published records · **2942** players · **40** fighters
-- **247** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
-- **199** pending review item(s) — absent from the site, never guessed
+- **16580** published records · **2939** players · **40** fighters
+- **244** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
+- **198** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **9** of 9 confirmed fighter-named players present in the registry; every other handle resolves to no fighter
 - **0** record(s) held on 0 unconfirmed fighter-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -16,9 +16,9 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9628 | 9628 | 9534 | 9534 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9633 | 9633 | 9539 | 9539 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
-| gbvsReplayChannel | gbvsReplayChannel | 1973 | 1973 | 1773 | 1773 | 126 (120s) | 0 | 52 |
+| gbvsReplayChannel | gbvsReplayChannel | 1924 | 1924 | 1737 | 1737 | 117 (120s) | 0 | 48 |
 | yumegiwa | yumegiwa | 1064 | 1064 | 934 | 934 | 10 (120s) | 0 | 4 |
 | risingReplays _(frozen)_ | risingReplays | — | — | — | 654 | — | — | — |
 | gbFightingReplays _(frozen)_ | gbFightingReplays | — | — | — | 598 | — | — | — |
@@ -49,7 +49,7 @@ that name a parser problem are `no-char`, `no-handle` and `slot-ambiguous`;
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | highLevelReplays | 0 | 0 | 0 | 3 | 85 | 0 | 5 | 1 | 0 | 0 | 0 |
 | kakuken | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel | 0 | 0 | 0 | 126 | 50 | 1 | 21 | 1 | 1 | 0 | 0 |
+| gbvsReplayChannel | 0 | 0 | 0 | 117 | 46 | 1 | 21 | 1 | 1 | 0 | 0 |
 | yumegiwa | 0 | 0 | 0 | 10 | 118 | 0 | 2 | 0 | 0 | 0 | 0 |
 
 ## Slot order, per intake — both sides tallied
@@ -62,9 +62,9 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 19066 | 0 | 2 | 6 (0.0%) | 19068 |
+| highLevelReplays | handle-outside | 19076 | 0 | 2 | 6 (0.0%) | 19078 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
-| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3130 | 9 (0.3%) | 3546 |
+| gbvsReplayChannel | handle-first-bare | 365 | 1 | 3108 | 9 (0.3%) | 3474 |
 | yumegiwa | handle-outside | 1868 | 0 | 0 | 1 (0.1%) | 1868 |
 
 _On a `handle-first-bare` channel a `chars-outside` share means a side written
@@ -79,23 +79,23 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7108 | 1657 | 536 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 233 | 7113 | 1657 | 536 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
 | kakuken · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kakuken · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1491 | 230 | 0 |
-| gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 65 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 25 | 24 | 18 |
+| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1459 | 226 | 0 |
+| gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 62 | 0 | 0 | 0 | 0 | 0 |
+| gbvsReplayChannel · other misses | 0 | 2 | 10 | 43 | 4 | 3 | 25 | 20 | 18 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 578 | 238 | 0 |
 | yumegiwa · match-shaped misses | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | yumegiwa · other misses | 0 | 6 | 2 | 0 | 0 | 0 | 3 | 2 | 115 |
 
 ## Handles
 
-- word count per side: 1 → 25176 · 2 → 1131 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
-- 306 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
+- word count per side: 1 → 25118 · 2 → 1127 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- 305 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
 ## Version tokens — counted, never a patch
@@ -114,15 +114,16 @@ blocking: a departure is usually real (a video deleted or made private). It exis
 the dominant channel deleted part of its own back catalogue at 2–3 videos a day for nine
 months — too slow for the collapse guard, too steady for the silence alarm.
 
-_None this run._
+**37** record(s) left:
+- **gbvsReplayChannel** — 37: `2PZ6YZm2j-Q`, `ZJrPQqkYqpA`, `18cpxyCq_XA`, `Pmy88s9rVXs`, `qGgZJE-5Qa4`, `hzVmmbcjbLw`, `nIkqZLY22nY`, `g0OkKV3Ve1E`, `1BqL04IQBBI`, `00Wl9rss5-k`, `zm7CjDbLFpc`, `yljmwySP5Sk`, `NukbuaF2PTQ`, `JSvifTNZJC8`, `WW_iwLo12CQ`, `Cur46c7clFg`, `HR8g4m3hJeo`, `1i63jzEi1eE`, `LQYWh9iJCwg`, `lt3ZdHOMBZ4`, `RNhR77HUoJ0`, `ejMYu1n2MMQ`, `45OS9O973NA`, `IuoPh3yU6cQ`, `qeEkw-HByI8` … +12 more
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
 A signature is player pair × fighter pair × upload day. It is a HYPOTHESIS about footage
 identity, not a verdict: a rematch is a legitimate collision, so nothing is dropped on it.
 
-- **170** signature(s) cover more than one record, **349** record(s) in all (2.1% of the archive)
-- **44** of those span more than one intake — the case the intake key cannot see
+- **169** signature(s) cover more than one record, **346** record(s) in all (2.1% of the archive)
+- **43** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
 - 2026-09-20 artorias / xerom (charlotta / id): `a1JoXbjJgow` gbvsReplayChannel, `MMF0ctxEXjA` highLevelReplays
@@ -150,7 +151,7 @@ Held for review: none.
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-99 events with placements read; 70 of 2942 registry players carry a title (91 wins). 7 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+99 events with placements read; 70 of 2939 registry players carry a title (91 wins). 7 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `kojicoco` 8W/3R · `skyll` 7W/4R · `gamera` 5W/5R · `space` 7W/3R · `zane` 4W/6R · `socky` 3W/6R · `blueskyguybsg` 1W/7R · `zangief-dream` 4W/4R · `elsa` 3W/2R · `fitizen` 3W/2R · `monarch` 4W/1R · `shio` 3W/2R · `xerom` 3W/2R · `zippy` 3W/2R · `tororo` 3W/1R · `pixi` 1W/2R · `zenith` 1W/2R · `arkangel` 1W/1R · `bepaw` 1W/1R · `dragoi` 2W/0R · `fukunaga` 1W/1R · `goenitz` 1W/1R · `kasausagi` 2W/0R · `ren` 0W/2R · `rookies` 2W/0R · `ryazo` 2W/0R · `scavengerz` 1W/1R · `tyurara` 1W/1R · `vivi` 1W/1R · `wavie` 1W/1R · `whh` 0W/2R · `aarondamac` 1W/0R · `ammysensei` 0W/1R · `artorias` 1W/0R · `bonsai` 0W/1R · `cals` 0W/1R · `coach-steve` 0W/1R · `debagame` 1W/0R · `default` 0W/1R · `desangel213` 0W/1R · `dudeakoff` 0W/1R · `framework` 0W/1R · `gobou` 0W/1R · `havaniceday` 0W/1R · `incendiate` 1W/0R · `insurgent` 1W/0R · `kosame` 1W/0R · `ladewaybac` 1W/0R · `lucar` 0W/1R · `mfh` 0W/1R · `minatocco` 0W/1R · `miraias` 0W/1R · `mirri` 1W/0R · `naiwang` 0W/1R · `nyan-derthal` 0W/1R · `nyantic` 0W/1R · `raz` 0W/1R · `real-ice` 0W/1R · `releasebogus` 1W/0R · `saltz` 0W/1R · `satoshiixrd` 0W/1R · `senpaispyder` 1W/0R · `shinchire` 0W/1R · `shinku` 1W/0R · `shirou` 0W/1R · `sho-san` 0W/1R · `sonic-san` 0W/1R · `tako` 1W/0R · `teiga` 0W/1R · `tenuredmule` 0W/1R
 
@@ -195,7 +196,7 @@ approximate shape; this is the precise version, straight from the parser.
 - `3Tza306uUm8` no-vs: GBVSR:🔥Katalina 2.5 RoundUp | High Level Gameplay🔥
 - `j3Gk6lSoYd4` no-vs: GBVSR:🔥Seox 2.5 RoundUp | High Level Gameplay🔥
 
-**gbvsReplayChannel** — 52
+**gbvsReplayChannel** — 48
 
 - `rgiEg5UMNs0` no-char: GBVSR High Level Gameplay Kino Matera VS JK Lancelot
 - `tg__EDFab90` no-handle: GBVSR High Level Gameplay Gran Beatrix VS Testarossa 2B
@@ -230,14 +231,13 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 4× `Zira s Day`
 - 3× `Diaphone s Day`
 - 3× `Framework s Day`
-- 3× `Kazunoko Tries`
 - 2× `Arc World Tour LET S WATCH`
 - 2× `Character`
 - 2× `Debagame s Day`
 - 2× `Evo Japan Day Reastream Come Watch`
+- 2× `Kazunoko Tries`
 - 2× `Osakanasan s Day`
 - 2× `Rookies s Day`
-- 1× `All Dialogues Plus All Outfit Colors`
 - 1× `Arc World Tour Day LET S WATCH`
 - 1× `Arc World Tour LCQ Day Reastream Come Watch`
 - 1× `Battle Pass Mode Info`
@@ -251,7 +251,6 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 1× `Cygames Cup Special Tako Gobou Rookies Only`
 - 1× `Debagame Gamera Tororo An Three Way`
 - 1× `Debagame Vain Gamera`
-- 1× `Diaphone Looking Good`
 - 1× `Diaphone Yowzah Lunalu`
 - 1× `Dim Toki Owachan`
 - 1× `DoubleE Kiwi Hinababo`
@@ -262,7 +261,9 @@ RANK_PREFIX leak (parse.ts): **0** residue line(s) over 0 miss(es) still carry a
 - 1× `Framework VsHinokino`
 - 1× `Gamera Finally Tries`
 - 1× `Gamera Lady Serenity`
-- … 69 more
+- 1× `Gamera Part`
+- 1× `Gamera Pipipi`
+- … 66 more
 
 ## Replay Theater cross-check
 
@@ -342,4 +343,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-21T19:31:19.218Z_
+_Generated 2026-12-22T17:18:35.497Z_

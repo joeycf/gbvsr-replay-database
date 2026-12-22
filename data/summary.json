@@ -1,9 +1,9 @@
 {
   "game": "gbvsr",
   "name": "Granblue Fantasy Versus: Rising",
-  "replays": 16611,
-  "players": 2942,
+  "replays": 16580,
+  "players": 2939,
   "characters": 40,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "engine": "v0.19.0"
 }

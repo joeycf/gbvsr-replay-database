@@ -3876,35 +3876,6 @@
     }
   },
   {
-    "id": "m_cCRQuUJsQ",
-    "kind": "duplicate-candidate",
-    "channel": "risingReplays",
-    "title": "GBVSR - Shinku [Beatrix] vs. Ktang [Narmaya]⭐Masters Ranked Matches⭐(1440p)",
-    "publishedAt": "2024-05-24T22:00:34Z",
-    "durationSec": 355,
-    "handles": [
-      "Shinku",
-      "Ktang"
-    ],
-    "duplicates": {
-      "signature": {
-        "players": [
-          "ktang",
-          "shinku"
-        ],
-        "characters": [
-          "beatrix",
-          "narmaya"
-        ],
-        "playedOn": "2024-05-24"
-      },
-      "ids": [
-        "m_cCRQuUJsQ",
-        "lt3ZdHOMBZ4"
-      ]
-    }
-  },
-  {
     "id": "qSRqB7YpGhU",
     "kind": "duplicate-candidate",
     "channel": "highLevelReplays",
@@ -3929,8 +3900,7 @@
       },
       "ids": [
         "qSRqB7YpGhU",
-        "QE5b4qs8j5g",
-        "45OS9O973NA"
+        "QE5b4qs8j5g"
       ]
     }
   },
