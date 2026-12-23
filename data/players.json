@@ -3257,6 +3257,10 @@
     "handle": "Flupperich"
   },
   {
+    "id": "fly",
+    "handle": "Fly"
+  },
+  {
     "id": "fn-bum",
     "handle": "FN Bum"
   },
@@ -4986,6 +4990,10 @@
   {
     "id": "itsonlytux",
     "handle": "ItsOnlyTux"
+  },
+  {
+    "id": "itsuki",
+    "handle": "Itsuki"
   },
   {
     "id": "itsvisualzh",
@@ -10602,7 +10610,12 @@
   },
   {
     "id": "sharkmovie",
-    "handle": "SharkMovie"
+    "handle": "SharkMovie",
+    "extra": {
+      "aliases": [
+        "Sharkmovie"
+      ]
+    }
   },
   {
     "id": "sharkz",
@@ -12281,6 +12294,10 @@
         "TimE"
       ]
     }
+  },
+  {
+    "id": "time-patapon",
+    "handle": "Time Patapon"
   },
   {
     "id": "tintan100",
