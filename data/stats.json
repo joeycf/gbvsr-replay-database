@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 16634,
+    "replays": 16647,
     "characters": 40,
-    "players": 2942,
+    "players": 2943,
     "byPatch": {
       "1.0": 820,
       "1.1": 778,
@@ -26,40 +26,42 @@
       "2.40": 824,
       "2.50": 398,
       "2.51": 2209,
-      "2.60": 1137
+      "2.60": 1150
     }
   },
   "characterUsage": {
+    "beatrix": 1267,
+    "vane": 627,
+    "narmaya": 1853,
+    "avatar-belial": 969,
+    "versusia": 830,
+    "anila": 774,
+    "lancelot": 625,
+    "vira": 1238,
+    "percival": 591,
+    "gran": 793,
+    "zeta": 1068,
+    "galleon": 793,
+    "eustace": 616,
+    "vikala": 674,
+    "zooey": 800,
+    "seox": 810,
     "ferry": 806,
     "sandalphon": 544,
-    "zeta": 1067,
-    "versusia": 829,
     "vaseraga": 1006,
     "2b": 1050,
-    "narmaya": 1852,
-    "galleon": 792,
-    "vira": 1234,
-    "vane": 626,
-    "beatrix": 1266,
-    "gran": 792,
-    "anila": 770,
     "yuel": 932,
     "id": 193,
     "wilnas": 520,
-    "avatar-belial": 966,
     "nier": 883,
     "soriz": 947,
     "ilsa": 342,
     "grimnir": 630,
     "metera": 1135,
-    "zooey": 799,
     "lucilius": 1201,
-    "vikala": 673,
     "djeeta": 953,
     "anre": 430,
     "belial": 1066,
-    "eustace": 614,
-    "percival": 590,
     "lowain": 622,
     "katalina": 805,
     "cagliostro": 1215,
@@ -67,8 +69,6 @@
     "charlotta": 762,
     "beelzebub": 844,
     "meg": 326,
-    "seox": 809,
-    "lancelot": 623,
     "siegfried": 1081
   },
   "byPatchUsage": {
@@ -869,36 +869,38 @@
       "anre": 31
     },
     "2.60": {
+      "beatrix": 76,
+      "vane": 42,
+      "narmaya": 103,
+      "avatar-belial": 85,
+      "versusia": 68,
+      "anila": 59,
+      "lancelot": 36,
+      "vira": 117,
+      "percival": 26,
+      "gran": 45,
+      "zeta": 76,
+      "galleon": 128,
+      "eustace": 25,
+      "vikala": 37,
+      "zooey": 44,
+      "seox": 27,
       "ferry": 50,
       "sandalphon": 46,
-      "zeta": 75,
-      "versusia": 67,
       "vaseraga": 44,
       "2b": 56,
-      "narmaya": 102,
-      "galleon": 127,
-      "vira": 113,
-      "vane": 41,
-      "beatrix": 75,
-      "gran": 44,
-      "anila": 55,
       "yuel": 51,
       "id": 193,
       "wilnas": 53,
-      "avatar-belial": 82,
       "nier": 58,
       "soriz": 55,
       "ilsa": 51,
       "grimnir": 12,
       "metera": 53,
-      "zooey": 43,
       "lucilius": 54,
-      "vikala": 36,
       "djeeta": 84,
       "anre": 30,
       "belial": 57,
-      "eustace": 23,
-      "percival": 25,
       "lowain": 38,
       "katalina": 47,
       "cagliostro": 59,
@@ -906,8 +908,6 @@
       "charlotta": 75,
       "beelzebub": 37,
       "meg": 24,
-      "seox": 26,
-      "lancelot": 34,
       "siegfried": 50
     }
   },
@@ -927,6 +927,105 @@
     },
     "8687": {
       "metera": 1
+    },
+    "korius": {
+      "beatrix": 47,
+      "vane": 3,
+      "vira": 2,
+      "nier": 27
+    },
+    "mox": {
+      "vane": 14
+    },
+    "hursix": {
+      "narmaya": 244,
+      "sandalphon": 5,
+      "zeta": 2
+    },
+    "kito": {
+      "avatar-belial": 2
+    },
+    "sukinoe": {
+      "versusia": 21,
+      "wilnas": 1,
+      "narmaya": 1
+    },
+    "mystic": {
+      "anila": 12
+    },
+    "トスイーオス": {
+      "lancelot": 2
+    },
+    "オオカワ": {
+      "vira": 90
+    },
+    "sk": {
+      "anila": 49,
+      "vane": 16,
+      "charlotta": 1,
+      "meg": 8
+    },
+    "ヒラヌル": {
+      "percival": 9
+    },
+    "アルカシ": {
+      "avatar-belial": 45
+    },
+    "albireo": {
+      "gran": 97,
+      "id": 1,
+      "beatrix": 5,
+      "katalina": 10,
+      "meg": 2,
+      "vikala": 1
+    },
+    "yabai": {
+      "avatar-belial": 10
+    },
+    "uribou": {
+      "zeta": 28
+    },
+    "okawa": {
+      "vira": 71
+    },
+    "evil": {
+      "galleon": 23
+    },
+    "zippies": {
+      "eustace": 13
+    },
+    "mythie": {
+      "vira": 28
+    },
+    "anija": {
+      "vikala": 24,
+      "djeeta": 6
+    },
+    "aruto": {
+      "zooey": 26
+    },
+    "debagame": {
+      "eustace": 91,
+      "lancelot": 6,
+      "vaseraga": 280,
+      "vane": 50,
+      "ilsa": 6,
+      "wilnas": 12,
+      "sandalphon": 10,
+      "vikala": 2,
+      "beatrix": 1,
+      "avatar-belial": 2
+    },
+    "miraias": {
+      "seox": 73,
+      "eustace": 38,
+      "belial": 3,
+      "meg": 1,
+      "galleon": 5,
+      "sandalphon": 4,
+      "siegfried": 3,
+      "ferry": 1,
+      "beatrix": 5
     },
     "uno": {
       "ferry": 17
@@ -967,33 +1066,17 @@
       "zeta": 8,
       "yuel": 24
     },
-    "sukinoe": {
-      "versusia": 20,
-      "wilnas": 1,
-      "narmaya": 1
-    },
     "jf": {
       "vaseraga": 46
     },
     "eri": {
       "2b": 28
     },
-    "hursix": {
-      "narmaya": 243,
-      "sandalphon": 5,
-      "zeta": 2
-    },
     "hideo": {
       "galleon": 10
     },
-    "okawa": {
-      "vira": 70
-    },
     "sorumei": {
       "vane": 17
-    },
-    "uribou": {
-      "zeta": 27
     },
     "setanta": {
       "versusia": 51
@@ -1086,9 +1169,6 @@
       "lucilius": 26,
       "sandalphon": 7
     },
-    "mystic": {
-      "anila": 10
-    },
     "hinokino": {
       "sandalphon": 69,
       "lowain": 18,
@@ -1139,9 +1219,6 @@
     "hiiragi": {
       "grimnir": 10,
       "narmaya": 1
-    },
-    "mythie": {
-      "vira": 27
     },
     "shiraishi": {
       "metera": 52
@@ -1196,9 +1273,6 @@
       "meg": 1,
       "vikala": 4
     },
-    "yabai": {
-      "avatar-belial": 9
-    },
     "madfeng": {
       "soriz": 10
     },
@@ -1244,9 +1318,6 @@
       "belial": 27,
       "eustace": 2,
       "lucilius": 1
-    },
-    "アルカシ": {
-      "avatar-belial": 44
     },
     "rock": {
       "avatar-belial": 7,
@@ -1308,9 +1379,6 @@
     },
     "kaikisk": {
       "percival": 25
-    },
-    "オオカワ": {
-      "vira": 88
     },
     "amber": {
       "avatar-belial": 24,
@@ -1420,14 +1488,6 @@
       "avatar-belial": 1,
       "siegfried": 2
     },
-    "albireo": {
-      "gran": 96,
-      "id": 1,
-      "beatrix": 5,
-      "katalina": 10,
-      "meg": 2,
-      "vikala": 1
-    },
     "can-coffee": {
       "ferry": 71,
       "galleon": 9,
@@ -1438,9 +1498,6 @@
     },
     "トイ": {
       "cagliostro": 1
-    },
-    "zippies": {
-      "eustace": 12
     },
     "wandreh": {
       "lucilius": 4,
@@ -1456,9 +1513,6 @@
       "lowain": 1,
       "beelzebub": 3,
       "siegfried": 1
-    },
-    "aruto": {
-      "zooey": 25
     },
     "roki": {
       "beelzebub": 150,
@@ -1586,9 +1640,6 @@
     "orion": {
       "vira": 1
     },
-    "evil": {
-      "galleon": 22
-    },
     "桜庭エマ": {
       "vane": 3
     },
@@ -1645,16 +1696,6 @@
     },
     "waow": {
       "metera": 2
-    },
-    "anija": {
-      "vikala": 23,
-      "djeeta": 6
-    },
-    "korius": {
-      "beatrix": 46,
-      "vane": 3,
-      "vira": 2,
-      "nier": 27
     },
     "honkerz": {
       "meg": 5
@@ -1815,12 +1856,6 @@
       "sandalphon": 6,
       "djeeta": 4
     },
-    "sk": {
-      "anila": 47,
-      "vane": 16,
-      "charlotta": 1,
-      "meg": 8
-    },
     "topshoota": {
       "anre": 2,
       "eustace": 7
@@ -1959,9 +1994,6 @@
     "samsarr": {
       "lowain": 3,
       "versusia": 1
-    },
-    "kito": {
-      "avatar-belial": 1
     },
     "kino": {
       "lancelot": 4,
@@ -2200,18 +2232,6 @@
       "avatar-belial": 1,
       "versusia": 19
     },
-    "debagame": {
-      "eustace": 90,
-      "lancelot": 6,
-      "vaseraga": 280,
-      "vane": 50,
-      "ilsa": 6,
-      "wilnas": 12,
-      "sandalphon": 10,
-      "vikala": 2,
-      "beatrix": 1,
-      "avatar-belial": 2
-    },
     "snow": {
       "katalina": 7,
       "beatrix": 30,
@@ -2234,17 +2254,6 @@
       "lucilius": 1,
       "gran": 2,
       "nier": 69
-    },
-    "miraias": {
-      "eustace": 38,
-      "seox": 72,
-      "belial": 3,
-      "meg": 1,
-      "galleon": 5,
-      "sandalphon": 4,
-      "siegfried": 3,
-      "ferry": 1,
-      "beatrix": 5
     },
     "ammysensei": {
       "versusia": 1,
@@ -2698,9 +2707,6 @@
     },
     "sttailly": {
       "cagliostro": 1
-    },
-    "mox": {
-      "vane": 13
     },
     "ktang": {
       "narmaya": 177,
@@ -3226,9 +3232,6 @@
     "れれれ": {
       "zeta": 2,
       "siegfried": 7
-    },
-    "ヒラヌル": {
-      "percival": 8
     },
     "freesia": {
       "lowain": 66,
