@@ -1,6 +1,6 @@
 # GBVSR pipeline report
 
-- **16660** published records · **2945** players · **40** fighters
+- **16670** published records · **2945** players · **40** fighters
 - **247** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
 - **199** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -16,9 +16,9 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9666 | 9666 | 9572 | 9572 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9675 | 9675 | 9581 | 9581 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
-| gbvsReplayChannel | gbvsReplayChannel | 1976 | 1976 | 1776 | 1776 | 126 (120s) | 0 | 52 |
+| gbvsReplayChannel | gbvsReplayChannel | 1977 | 1977 | 1777 | 1777 | 126 (120s) | 0 | 52 |
 | yumegiwa | yumegiwa | 1072 | 1072 | 942 | 942 | 10 (120s) | 0 | 4 |
 | risingReplays _(frozen)_ | risingReplays | — | — | — | 654 | — | — | — |
 | gbFightingReplays _(frozen)_ | gbFightingReplays | — | — | — | 598 | — | — | — |
@@ -62,9 +62,9 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 19142 | 0 | 2 | 6 (0.0%) | 19144 |
+| highLevelReplays | handle-outside | 19160 | 0 | 2 | 6 (0.0%) | 19162 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
-| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3136 | 10 (0.3%) | 3552 |
+| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3138 | 10 (0.3%) | 3554 |
 | yumegiwa | handle-outside | 1884 | 0 | 0 | 1 (0.1%) | 1884 |
 
 _On a `handle-first-bare` channel a `chars-outside` share means a side written
@@ -79,13 +79,13 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7143 | 1659 | 536 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7152 | 1659 | 536 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
 | kakuken · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kakuken · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1494 | 230 | 0 |
+| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1495 | 230 | 0 |
 | gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 65 | 0 | 0 | 0 | 0 | 0 |
 | gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 25 | 24 | 18 |
 | yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 583 | 241 | 0 |
@@ -94,7 +94,7 @@ single-pairing sessions (recon 2026-09-29).
 
 ## Handles
 
-- word count per side: 1 → 25271 · 2 → 1134 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- word count per side: 1 → 25290 · 2 → 1135 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
 - 306 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
@@ -342,4 +342,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-26T15:57:39.624Z_
+_Generated 2026-12-27T16:41:39.853Z_
