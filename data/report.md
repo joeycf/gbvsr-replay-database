@@ -1,6 +1,26 @@
+## ⚠ ACTION REQUIRED
+
+5 self-expiring gate(s) are due:
+
+- **risingReplays** (frozen-watch, due 2026-12-28)
+  Rising Replays (risingReplays) has been frozen since 2024-07-14, last looked at 2026-09-29. Quarterly look: has it resumed Rising uploads (unfreeze and refetch), or are its videos gone (run a videos.list over its carried ids and record an `unplayable` block — checklist 7c)? Then set frozen.reviewedAt to today in scripts/channels.ts.
+
+- **gbFightingReplays** (frozen-watch, due 2026-12-28)
+  GBFightingReplays (gbFightingReplays) has been frozen since 2024-10-07, last looked at 2026-09-29. Quarterly look: has it resumed Rising uploads (unfreeze and refetch), or are its videos gone (run a videos.list over its carried ids and record an `unplayable` block — checklist 7c)? Then set frozen.reviewedAt to today in scripts/channels.ts.
+
+- **gbvsrReplay** (frozen-watch, due 2026-12-28)
+  GBVSR Replay (gbvsrReplay) has been frozen since 2024-04-05, last looked at 2026-09-29. Quarterly look: has it resumed Rising uploads (unfreeze and refetch), or are its videos gone (run a videos.list over its carried ids and record an `unplayable` block — checklist 7c)? Then set frozen.reviewedAt to today in scripts/channels.ts.
+
+- **fgHighLevel** (frozen-watch, due 2026-12-28)
+  Fighting Games: High Level Gameplay (fgHighLevel) has been frozen since 2025-04-14, last looked at 2026-09-29. Quarterly look: has it resumed Rising uploads (unfreeze and refetch), or are its videos gone (run a videos.list over its carried ids and record an `unplayable` block — checklist 7c)? Then set frozen.reviewedAt to today in scripts/channels.ts.
+
+- **fan-kit** (art-licence, due 2026-12-28)
+  The Fan Kit terms were last verified 2026-09-29. Re-run `npm run data:art`, which re-reads Articles 1–3 before any fetch. If Cygames has revoked the licence (Article 3), run `npm run data:art:revoked` — ONE command replaces every Fan Kit derivative with generated tiles and deletes the rest.
+
+
 # GBVSR pipeline report
 
-- **16670** published records · **2945** players · **40** fighters
+- **16681** published records · **2945** players · **40** fighters
 - **247** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
 - **199** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -16,7 +36,7 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9675 | 9675 | 9581 | 9581 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9686 | 9686 | 9592 | 9592 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
 | gbvsReplayChannel | gbvsReplayChannel | 1977 | 1977 | 1777 | 1777 | 126 (120s) | 0 | 52 |
 | yumegiwa | yumegiwa | 1072 | 1072 | 942 | 942 | 10 (120s) | 0 | 4 |
@@ -62,7 +82,7 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 19160 | 0 | 2 | 6 (0.0%) | 19162 |
+| highLevelReplays | handle-outside | 19182 | 0 | 2 | 6 (0.0%) | 19184 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
 | gbvsReplayChannel | handle-first-bare | 415 | 1 | 3138 | 10 (0.3%) | 3554 |
 | yumegiwa | handle-outside | 1884 | 0 | 0 | 1 (0.1%) | 1884 |
@@ -79,7 +99,7 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7152 | 1659 | 536 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7163 | 1659 | 536 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
@@ -94,8 +114,8 @@ single-pairing sessions (recon 2026-09-29).
 
 ## Handles
 
-- word count per side: 1 → 25290 · 2 → 1135 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
-- 306 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
+- word count per side: 1 → 25311 · 2 → 1136 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- 307 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
 ## Version tokens — counted, never a patch
@@ -342,4 +362,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-27T16:41:39.853Z_
+_Generated 2026-12-28T20:22:59.194Z_

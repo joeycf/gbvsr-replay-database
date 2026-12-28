@@ -8045,10 +8045,10 @@
   },
   {
     "id": "nauthiz",
-    "handle": "nauthiz",
+    "handle": "Nauthiz",
     "extra": {
       "aliases": [
-        "Nauthiz"
+        "nauthiz"
       ]
     }
   },
@@ -13299,7 +13299,12 @@
   },
   {
     "id": "xzuanj",
-    "handle": "XzuanJ"
+    "handle": "XzuanJ",
+    "extra": {
+      "aliases": [
+        "xzuanj"
+      ]
+    }
   },
   {
     "id": "yaayturtle",
