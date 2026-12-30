@@ -246,6 +246,35 @@
     "durationSec": 366
   },
   {
+    "id": "vTEFWzRR4m4",
+    "kind": "duplicate-candidate",
+    "channel": "highLevelReplays",
+    "title": "GBVSR:🔥DARK0ZER0 (Avatar Belial) Vs Har3ch1 (Lowain)🔥| High Level Gameplay.",
+    "publishedAt": "2026-12-29T23:00:34Z",
+    "durationSec": 359,
+    "handles": [
+      "DARK0ZER0",
+      "Har3ch1"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "dark0zer0",
+          "har3ch1"
+        ],
+        "characters": [
+          "avatar-belial",
+          "lowain"
+        ],
+        "playedOn": "2026-12-29"
+      },
+      "ids": [
+        "vTEFWzRR4m4",
+        "OtWKs1MGXVQ"
+      ]
+    }
+  },
+  {
     "id": "DemlrKW4JIs",
     "kind": "duplicate-candidate",
     "channel": "yumegiwa",

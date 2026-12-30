@@ -20,9 +20,9 @@
 
 # GBVSR pipeline report
 
-- **16694** published records · **2946** players · **40** fighters
+- **16707** published records · **2946** players · **40** fighters
 - **247** mirror match(es) (1.5%) — the stat unit is side appearances, so each adds 2 to one character (scripts/emit.ts)
-- **199** pending review item(s) — absent from the site, never guessed
+- **200** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **9** of 9 confirmed fighter-named players present in the registry; every other handle resolves to no fighter
 - **0** record(s) held on 0 unconfirmed fighter-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -36,10 +36,10 @@ counter-pick (recon 2026-09-29). `too-short` is judged against the floor in brac
 
 | intake | source | raw | GBVSR-marked | parsed | published | too-short (floor) | live | rejects naming a fighter |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | highLevelReplays | 9693 | 9693 | 9599 | 9599 | 3 (120s) | 0 | 91 |
+| highLevelReplays | highLevelReplays | 9702 | 9702 | 9608 | 9608 | 3 (120s) | 0 | 91 |
 | kakuken | kakuken | 958 | 958 | 958 | 958 | 0 (120s) | 0 | 0 |
-| gbvsReplayChannel | gbvsReplayChannel | 1978 | 1978 | 1778 | 1778 | 126 (120s) | 0 | 52 |
-| yumegiwa | yumegiwa | 1077 | 1077 | 947 | 947 | 10 (120s) | 0 | 4 |
+| gbvsReplayChannel | gbvsReplayChannel | 1979 | 1979 | 1779 | 1779 | 126 (120s) | 0 | 52 |
+| yumegiwa | yumegiwa | 1080 | 1080 | 950 | 950 | 10 (120s) | 0 | 4 |
 | risingReplays _(frozen)_ | risingReplays | — | — | — | 654 | — | — | — |
 | gbFightingReplays _(frozen)_ | gbFightingReplays | — | — | — | 598 | — | — | — |
 | gbvsrReplay _(frozen)_ | gbvsrReplay | — | — | — | 123 | — | — | — |
@@ -82,10 +82,10 @@ printed it.
 
 | intake | declared | handle-outside | chars-outside | handle-first-bare | tie-broken | sides |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays | handle-outside | 19196 | 0 | 2 | 6 (0.0%) | 19198 |
+| highLevelReplays | handle-outside | 19214 | 0 | 2 | 6 (0.0%) | 19216 |
 | kakuken | handle-outside | 1916 | 0 | 0 | 6 (0.3%) | 1916 |
-| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3140 | 10 (0.3%) | 3556 |
-| yumegiwa | handle-outside | 1894 | 0 | 0 | 1 (0.1%) | 1894 |
+| gbvsReplayChannel | handle-first-bare | 415 | 1 | 3142 | 10 (0.3%) | 3558 |
+| yumegiwa | handle-outside | 1900 | 0 | 0 | 1 (0.1%) | 1900 |
 
 _On a `handle-first-bare` channel a `chars-outside` share means a side written
 _character-first — the channel's own inconsistency, read rather than guessed._
@@ -99,22 +99,22 @@ single-pairing sessions (recon 2026-09-29).
 
 | intake · population | 0 (live/unknown) | 1–29s | 30–59s | 60–119s | 120–179s | 180–299s | 300–599s | 600–1799s | 1800s+ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7169 | 1660 | 536 |
+| highLevelReplays · records | 0 | 0 | 0 | 0 | 0 | 234 | 7178 | 1660 | 536 |
 | highLevelReplays · match-shaped misses | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | highLevelReplays · other misses | 0 | 0 | 0 | 0 | 0 | 1 | 9 | 16 | 65 |
 | kakuken · records | 0 | 0 | 0 | 0 | 0 | 18 | 917 | 23 | 0 |
 | kakuken · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kakuken · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1496 | 230 | 0 |
+| gbvsReplayChannel · records | 0 | 0 | 0 | 0 | 7 | 45 | 1497 | 230 | 0 |
 | gbvsReplayChannel · match-shaped misses | 0 | 0 | 0 | 65 | 0 | 0 | 0 | 0 | 0 |
 | gbvsReplayChannel · other misses | 0 | 3 | 10 | 48 | 4 | 3 | 25 | 24 | 18 |
-| yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 587 | 242 | 0 |
+| yumegiwa · records | 0 | 0 | 0 | 0 | 2 | 116 | 589 | 243 | 0 |
 | yumegiwa · match-shaped misses | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | yumegiwa · other misses | 0 | 6 | 2 | 0 | 0 | 0 | 3 | 2 | 115 |
 
 ## Handles
 
-- word count per side: 1 → 25337 · 2 → 1136 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
+- word count per side: 1 → 25362 · 2 → 1137 · 3 → 91 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS, Strive's measured value; a bump at 5 is where decoration leaks show first)
 - 307 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue
 
@@ -141,7 +141,7 @@ _None this run._
 A signature is player pair × fighter pair × upload day. It is a HYPOTHESIS about footage
 identity, not a verdict: a rematch is a legitimate collision, so nothing is dropped on it.
 
-- **170** signature(s) cover more than one record, **349** record(s) in all (2.1% of the archive)
+- **171** signature(s) cover more than one record, **351** record(s) in all (2.1% of the archive)
 - **44** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
@@ -362,4 +362,4 @@ guessing this module refuses.
 > gbvsrReplay: frozen since 2024-04-05, 123 record(s) carried.
 > fgHighLevel: frozen since 2025-04-14, 186 record(s) carried.
 
-_Generated 2026-12-29T17:36:14.364Z_
+_Generated 2026-12-30T17:21:29.040Z_

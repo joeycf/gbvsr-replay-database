@@ -2791,8 +2791,8 @@
     "handle": "Drunk Rat"
   },
   {
-    "id": "dsar",
-    "handle": "Dsar"
+    "id": "dsars",
+    "handle": "Dsars"
   },
   {
     "id": "duckator",
@@ -7808,7 +7808,8 @@
     "handle": "MR.VicTE",
     "extra": {
       "aliases": [
-        "Mr.VicTE"
+        "Mr.VicTE",
+        "MR.Victe"
       ]
     }
   },
